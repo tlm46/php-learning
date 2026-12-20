@@ -23,7 +23,7 @@ foreach ($students as $student) {
     $average = $sum / $count;
 
     echo "Имя: " . $student['name'] . "<br>";
-    echo "Возраст: " . $student['age'] . "<br>";
+    echo "Группа: " . $student['group'] . "<br>";
     if ($average >= 9) {
         echo "Отличник<br>";
     }
