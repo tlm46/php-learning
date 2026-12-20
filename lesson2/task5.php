@@ -1,18 +1,18 @@
 <?php
 $students = [
-    $student1 = [
+    [
         'name' => 'Иван',
-        'age' => 20,
+        'group' => 'infa-262',
         'grades' => [8, 10, 10]
     ],
-    $student2 = [
+    [
         'name' => 'Мария',
-        'age' => 22,
+        'group' => 'infa-262',
         'grades' => [9, 6, 10]
     ],
-    $student3 = [
+    [
         'name' => 'Алексей',
-        'age' => 19,
+        'group' => 'infa-262',
         'grades' => [5, 7, 8]
     ]
 ];

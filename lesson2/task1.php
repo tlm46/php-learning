@@ -1,7 +1,7 @@
 <?php
 $score = 60;
 
-if ($score < 0 && $score > 100) {
+if ($score < 0 || $score > 100) {
     echo "Invalid score";
 } elseif ($score >= 90) {
     echo "Отлично";

@@ -1,5 +1,7 @@
 <?php
 $grades = [8, 10, 7, 9, 6, 10, 5];
+$sum = 0;
+$i = 0;
 
 foreach ($grades as $grade) {
     $sum += $grade;

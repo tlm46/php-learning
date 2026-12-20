@@ -1,7 +1,7 @@
 <?php
 $numbers = [];
 
-for ($i = 0; $i <= 30; $i++) {
+for ($i = 0; $i <= 30; ++$i) {
     $numbers[$i] = $i;
 }
 
